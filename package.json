@@ -4,10 +4,10 @@
   "type": "module",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
+    "dev": "node init && tsx watch src/server.ts",
     "typecheck": "tsc --noEmit",
-    "build": "npm run db:generate && tsc -p tsconfig.build.json",
-    "start": "node dist/server.js",
+    "build": "node init && npm run db:generate && tsc -p tsconfig.build.json",
+    "start": "node init && node dist/server.js",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
